@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="filter">
+        <select id="genreFilter">
+                    <option value="">Filter Genre:</option>
+                    <option value="Fiction">Fiction</option>
+                    <option value="Non-Fiction">Non-Fiction</option>
+                    <option value="Sci-Fi">Sci-Fi</option>
+                    <option value="Fantasy">Fantasy</option>
+                    <option value="Mystery">Mystery</option>
+                    <option value="Biography">Biography</option>
+                    <option value="other">Other</option>
+        </select>
+
+        <input type="text" placeholder="Search Author:" id="authorFilter">
+    </div>
+    <form id="bookForm">
+
+            <div class="title">
+                <label>Title</label>
+                <input type="text" placeholder="Enter Title:" id="titleInput">
+                <small id="titleError"></small>
+            </div>
+
+            <div class="author">
+                <label>Author</label>
+                <input type="text" placeholder="Enter Author:" id="authorInput">
+                <small id="authorError"></small>
+            </div>
+            
+            <div class="genre">
+                <label>Genre</label>
+                <select id="genreInput">
+                    <option value="">Select Genre:</option>
+                    <option value="Fiction">Fiction</option>
+                    <option value="Non-Fiction">Non-Fiction</option>
+                    <option value="Sci-Fi">Sci-Fi</option>
+                    <option value="Fantasy">Fantasy</option>
+                    <option value="Mystery">Mystery</option>
+                    <option value="Biography">Biography</option>
+                    <option value="other">Other</option>
+                </select>
+                <small id="genreError"></small>
+            </div>
+
+            <div class="year">
+                <label>Year</label>
+                <input type="number" placeholder="Enter Year:" id="yearInput">
+                <small id="yearError"></small>
+            </div>
+
+            <div class="isbn">
+                <label>ISBN</label>
+                <input type="text" placeholder="Enter ISBN:" id="isbnInput">
+                <small id="isbnError"></small>
+            </div>
+
+            <div class="btn">
+            <button id="submitBtn">Save</button>
+
+            </div>
+        </form>
+    <div class="container"> 
+
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
